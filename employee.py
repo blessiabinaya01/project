@@ -5,7 +5,7 @@ employee = {
     "department": "IT"
 }
 
-print("Employee Details-feature1")
+print("Employee Deatils - feature1 and feature2")
 print("Name:", employee["name"])
 print("ID:", employee["id"])
 print("Salary:", employee["salary"])
